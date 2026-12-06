@@ -1,3 +1,3 @@
 parameter,value,unit,kind,source
-nominal_free_speed_design_cap,600,deg/s,author-reported controller design parameter, not measured maximum,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/README.md
+nominal_free_speed_design_cap,600,deg/s,author-reported controller design parameter; not measured maximum,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/README.md
 observed_positive_peak_velocity,462.5,deg/s,calculated directly from original CSV using source script positive-command maximum,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/scripts/matlab/process_phase1_bench_data.m
