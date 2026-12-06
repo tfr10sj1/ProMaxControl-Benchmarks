@@ -1,0 +1,15 @@
+parameter,value,unit,kind,source
+capacity_envelope_gamma,4.5,dimensionless,author-reported Phase 2 fit,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/README.md
+thermal_stall_torque,2.45,N*m,author-reported Phase 2 limit,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/README.md
+capacity_envelope_validation_R2,0.9521,dimensionless,author-reported Phase 2 validation,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/README.md
+nominal_free_speed_design_cap,600,deg/s,author-reported controller design parameter,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/README.md
+mean_peak_velocity_load_0.0Nm,361.5,deg/s,calculated directly from five original runs,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/scripts/matlab/process_phase1_bench_data.m
+mean_peak_abs_iq_load_0.0Nm,8.29046,A,calculated directly from five original runs,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/scripts/matlab/process_phase1_bench_data.m
+mean_peak_velocity_load_0.5Nm,370.25,deg/s,calculated directly from five original runs,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/scripts/matlab/process_phase1_bench_data.m
+mean_peak_abs_iq_load_0.5Nm,8.184459999999998,A,calculated directly from five original runs,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/scripts/matlab/process_phase1_bench_data.m
+mean_peak_velocity_load_1.0Nm,369.25,deg/s,calculated directly from five original runs,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/scripts/matlab/process_phase1_bench_data.m
+mean_peak_abs_iq_load_1.0Nm,8.33312,A,calculated directly from five original runs,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/scripts/matlab/process_phase1_bench_data.m
+mean_peak_velocity_load_1.5Nm,383.5,deg/s,calculated directly from five original runs,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/scripts/matlab/process_phase1_bench_data.m
+mean_peak_abs_iq_load_1.5Nm,8.452960000000001,A,calculated directly from five original runs,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/scripts/matlab/process_phase1_bench_data.m
+mean_peak_velocity_load_2.0Nm,388.25,deg/s,calculated directly from five original runs,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/scripts/matlab/process_phase1_bench_data.m
+mean_peak_abs_iq_load_2.0Nm,8.572579999999999,A,calculated directly from five original runs,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/scripts/matlab/process_phase1_bench_data.m

@@ -1,0 +1,13 @@
+{
+  "name": "BLDC steering actuator — rate saturation",
+  "source_commit": "2804e024cc5384aeb49a2fada341d9b707eac009",
+  "source_group": "test3_rate_saturation",
+  "license": "CC BY 4.0",
+  "csv_files": 40,
+  "dynamic_csv_files": 40,
+  "static_calibration_files": 0,
+  "rows": 4808,
+  "numeric_fields": 48080,
+  "timebase": "original recorded timestamps, irregular",
+  "scope": "complete original experiment series only"
+}

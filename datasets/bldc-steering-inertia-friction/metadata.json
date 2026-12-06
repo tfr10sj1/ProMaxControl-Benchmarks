@@ -1,0 +1,13 @@
+{
+  "name": "BLDC steering actuator — inertia and friction",
+  "source_commit": "2804e024cc5384aeb49a2fada341d9b707eac009",
+  "source_group": "test1_inertia_friction",
+  "license": "CC BY 4.0",
+  "csv_files": 31,
+  "dynamic_csv_files": 30,
+  "static_calibration_files": 1,
+  "rows": 3621,
+  "numeric_fields": 36177,
+  "timebase": "original recorded timestamps, irregular",
+  "scope": "complete original experiment series only"
+}

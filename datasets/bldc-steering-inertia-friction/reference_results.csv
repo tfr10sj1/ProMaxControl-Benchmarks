@@ -1,0 +1,6 @@
+parameter,value,unit,kind,source
+rotor_and_handwheel_inertia,0.0131,kg*m^2,author-reported Phase 1 parameter,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/README.md
+coulomb_friction,0.26815,N*m,author-reported Phase 1 parameter,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/README.md
+viscous_friction,0.00279,N*m*s/rad,author-reported Phase 1 parameter,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/README.md
+torque_constant,0.55,N*m/A,author-reported calibration parameter,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/README.md
+torque_constant_fit_R2,0.9995,dimensionless,author-reported rounded calibration R2,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/README.md

@@ -1,0 +1,2 @@
+parameter,value,unit,kind,source
+mean_transport_delay,64.06,ms,author-reported Phase 1 parameter,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/README.md

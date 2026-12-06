@@ -1,0 +1,13 @@
+{
+  "name": "BLDC steering actuator — torque and speed under load",
+  "source_commit": "2804e024cc5384aeb49a2fada341d9b707eac009",
+  "source_group": "test5_torque_speed_load",
+  "license": "CC BY 4.0",
+  "csv_files": 25,
+  "dynamic_csv_files": 25,
+  "static_calibration_files": 0,
+  "rows": 3004,
+  "numeric_fields": 30040,
+  "timebase": "original recorded timestamps, irregular",
+  "scope": "complete original experiment series only"
+}

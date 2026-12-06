@@ -1,0 +1,1 @@
+8c9dcdf81a52e86838a985c46648fe050534c552b61a8d26bc0355ed32d12371  BLDC_Torque_Speed_Load.zip

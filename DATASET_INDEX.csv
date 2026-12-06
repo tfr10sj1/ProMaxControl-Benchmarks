@@ -9,3 +9,7 @@ dataset,status,license,source
 "matlab-motorized-camera","Source link only","Redistribution permission not verified","https://www.mathworks.com/help/ident/examples.html"
 "robot-arm","Source link only","Provenance and redistribution permission not verified","https://www.mathworks.com/help/ident/examples.html"
 "bldc-steering-frequency-chirp","Complete 10-run experiment ZIP","CC BY 4.0","https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009"
+"bldc-steering-inertia-friction","Complete 30-run experiment ZIP plus calibration","CC BY 4.0","https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009"
+"bldc-steering-time-delay","Complete 30-run experiment ZIP","CC BY 4.0","https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009"
+"bldc-steering-rate-saturation","Complete 40-run experiment ZIP","CC BY 4.0","https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009"
+"bldc-steering-torque-speed-load","Complete 25-run experiment ZIP","CC BY 4.0","https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009"
