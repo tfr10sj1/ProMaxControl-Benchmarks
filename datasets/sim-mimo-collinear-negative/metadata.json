@@ -1,0 +1,52 @@
+{
+  "name": "Negative test: duplicate MIMO inputs",
+  "classification": "MIMO negative",
+  "source": "original synthetic dataset",
+  "time_column": "time_s",
+  "Ts_seconds": 0.1,
+  "inputs": [
+    "u1",
+    "u2"
+  ],
+  "outputs": [
+    "y1",
+    "y2"
+  ],
+  "units": "normalized deviations, time in seconds",
+  "splits": {
+    "identification": {
+      "rows": 640,
+      "seed": 18413,
+      "columns": 5,
+      "input_lag4_rank": 4,
+      "max_abs_state": 1.1289643971993726,
+      "js_replay_max_abs_error": 0
+    },
+    "validation": {
+      "rows": 320,
+      "seed": 93781,
+      "columns": 5,
+      "input_lag4_rank": 4,
+      "max_abs_state": 1.0613486256889195,
+      "js_replay_max_abs_error": 0
+    },
+    "test": {
+      "rows": 320,
+      "seed": 50129,
+      "columns": 5,
+      "input_lag4_rank": 4,
+      "max_abs_state": 1.073452248007992,
+      "js_replay_max_abs_error": 0
+    },
+    "stress": {
+      "rows": 320,
+      "seed": 72893,
+      "columns": 8,
+      "input_lag4_rank": 4,
+      "max_abs_state": 1.2148605612625458,
+      "js_replay_max_abs_error": 0
+    }
+  },
+  "stress_columns": "d1 and measurement_noise_y* are recorded challenge truth; do not treat as actuator channels",
+  "generation": "deterministic amplitude-modulated binary/multilevel input with separate seed per file; fixed input hold period per channel; no measurement noise in identification/validation/test, deterministic disturbance and bounded measurement noise in stress"
+}

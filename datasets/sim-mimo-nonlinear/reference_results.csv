@@ -1,0 +1,13 @@
+quantity,value,unit,provenance
+sample_time,0.1,s,exact model or calculated input diagnostic
+state_dimension,2,count,exact model or calculated input diagnostic
+input_dimension,2,count,exact model or calculated input diagnostic
+output_dimension,2,count,exact model or calculated input diagnostic
+identification_input_lag4_rank,8,count,exact model or calculated input diagnostic
+expected_full_lag4_rank,8,count,exact model or calculated input diagnostic
+x1_cubic,-0.025,normalized,exact model or calculated input diagnostic
+x1_cross,0.04,normalized,exact model or calculated input diagnostic
+x2_cubic,-0.03,normalized,exact model or calculated input diagnostic
+x2_cross,-0.035,normalized,exact model or calculated input diagnostic
+pole_1,0.8783095189484537,z-plane,exact model or calculated input diagnostic
+pole_2,0.7616904810515465,z-plane,exact model or calculated input diagnostic

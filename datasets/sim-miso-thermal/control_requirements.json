@@ -1,0 +1,39 @@
+{
+  "purpose": "independent controller evaluation on the supplied simulator, not on the fitted model alone",
+  "controlled_outputs": [
+    "y1"
+  ],
+  "manipulated_inputs": [
+    "u1",
+    "u2"
+  ],
+  "initial_state": [
+    0,
+    0
+  ],
+  "actuator_min": [
+    -1,
+    -1
+  ],
+  "actuator_max": [
+    1,
+    1
+  ],
+  "scenario": {
+    "reference_generator": "Use independent bounded step sequences; verify equilibrium feasibility first. For SIMO track one output; for nonminimum-phase respect inverse response. For unstable plants require stabilizing design.",
+    "disturbance_state1": "Add 0.03 to x1 update for samples 75–99 inclusive",
+    "duration_samples": 160,
+    "model_mismatch": "Optional separate challenge: vary the true A and B coefficients by documented ±5% and recheck feasibility/stability; not a claim of exhaustive robust stability."
+  },
+  "report": [
+    "free-run FIT and RMSE per output",
+    "input/output residual correlation",
+    "stability or correct rejection",
+    "tracking RMSE/IAE",
+    "settling, overshoot, steady-state error where defined",
+    "constraints and saturation",
+    "solver status",
+    "compiled C99 vs Python trajectory with explicit tolerance"
+  ],
+  "status": "proposed test requirements; no ProMaxControl execution in this package"
+}

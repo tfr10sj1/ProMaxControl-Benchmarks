@@ -1,0 +1,61 @@
+{
+  "purpose": "independent controller evaluation on the supplied simulator, not on the fitted model alone",
+  "controlled_outputs": [
+    "y1"
+  ],
+  "manipulated_inputs": [
+    "u1"
+  ],
+  "initial_state": [
+    0
+  ],
+  "actuator_min": [
+    -1
+  ],
+  "actuator_max": [
+    1
+  ],
+  "scenario": {
+    "samples": 160,
+    "reference": [
+      {
+        "k": 0,
+        "value": 0
+      },
+      {
+        "k": 10,
+        "value": 0.6
+      },
+      {
+        "k": 110,
+        "value": -0.4
+      }
+    ],
+    "disturbance": [
+      {
+        "k": 75,
+        "value": 0.03
+      },
+      {
+        "k": 100,
+        "value": 0
+      }
+    ],
+    "u_bounds": [
+      -1,
+      1
+    ]
+  },
+  "report": [
+    "free-run FIT and RMSE per output",
+    "input/output residual correlation",
+    "stability or correct rejection",
+    "tracking RMSE/IAE",
+    "settling, overshoot, steady-state error where defined",
+    "constraints and saturation",
+    "solver status",
+    "compiled C99 vs Python trajectory with explicit tolerance"
+  ],
+  "status": "proposed test requirements; no ProMaxControl execution in this package",
+  "scope": "known scalar plant state available as measured y; LQR gain optimal for unconstrained quadratic regulation, clipping is a separate constraint handling heuristic; PI is baseline not optimal; MPC solves stated box QP; no ProMaxControl or compiled C tested"
+}

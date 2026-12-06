@@ -1,0 +1,57 @@
+{
+  "PI": {
+    "Kp": 0.8,
+    "Ki_per_s": 0.4,
+    "Kd": 0,
+    "antiwindup": "conditional integration"
+  },
+  "LQR": {
+    "Q": 1,
+    "R": 0.2,
+    "P": 2.9963619036843054,
+    "K": 1.3309079357895401,
+    "equilibrium_feedforward": true,
+    "clipping": true
+  },
+  "MPC": {
+    "Q": 1,
+    "R": 0.2,
+    "horizon": 10,
+    "algorithm": "box-constrained quadratic coordinate descent",
+    "max_KKT_residual": 1.0738632205686827e-13,
+    "constant_reference_over_prediction_horizon": true,
+    "disturbance_preview": false
+  },
+  "scenario": {
+    "samples": 160,
+    "reference": [
+      {
+        "k": 0,
+        "value": 0
+      },
+      {
+        "k": 10,
+        "value": 0.6
+      },
+      {
+        "k": 110,
+        "value": -0.4
+      }
+    ],
+    "disturbance": [
+      {
+        "k": 75,
+        "value": 0.03
+      },
+      {
+        "k": 100,
+        "value": 0
+      }
+    ],
+    "u_bounds": [
+      -1,
+      1
+    ]
+  },
+  "scope": "known scalar plant state available as measured y; LQR gain optimal for unconstrained quadratic regulation, clipping is a separate constraint handling heuristic; PI is baseline not optimal; MPC solves stated box QP; no ProMaxControl or compiled C tested"
+}

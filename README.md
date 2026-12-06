@@ -35,3 +35,21 @@ Use original sampling, units and signal roles. Keep final validation untouched; 
 - [BLDC steering actuator — rate saturation](datasets/bldc-steering-rate-saturation/README.md): complete 40-run experiment, [ZIP](datasets/bldc-steering-rate-saturation/BLDC_Rate_Saturation.zip), CC BY 4.0.
 
 - [BLDC steering actuator — torque and speed under load](datasets/bldc-steering-torque-speed-load/README.md): complete 25-run experiment, [ZIP](datasets/bldc-steering-torque-speed-load/BLDC_Torque_Speed_Load.zip), CC BY 4.0.
+
+## Independent synthetic system-identification and control benchmarks
+
+These are original mathematical processes, not measured research data. All ZIPs contain exact plant truth, independent simulation code, fixed data splits and integrity checks. No ProMaxControl results are claimed. Public test data are holdouts, not blind tests.
+
+- [First-order thermal process (SISO)](datasets/sim-siso-first-order/README.md) — [ZIP](datasets/sim-siso-first-order/sim-siso-first-order.zip).
+- [Thermal process with input transport delay (SISO)](datasets/sim-siso-deadtime/README.md) — [ZIP](datasets/sim-siso-deadtime/sim-siso-deadtime.zip).
+- [Motor speed and position (SIMO)](datasets/sim-simo-motor/README.md) — [ZIP](datasets/sim-simo-motor/sim-simo-motor.zip).
+- [Two-actuator thermal process (MISO)](datasets/sim-miso-thermal/README.md) — [ZIP](datasets/sim-miso-thermal/sim-miso-thermal.zip).
+- [Cross-coupled two-zone process (MIMO)](datasets/sim-mimo-coupled/README.md) — [ZIP](datasets/sim-mimo-coupled/sim-mimo-coupled.zip).
+- [Inverse-response process (SISO)](datasets/sim-siso-nonminimum-phase/README.md) — [ZIP](datasets/sim-siso-nonminimum-phase/sim-siso-nonminimum-phase.zip).
+- [Flexible resonant mode (SISO)](datasets/sim-siso-resonance/README.md) — [ZIP](datasets/sim-siso-resonance/sim-siso-resonance.zip).
+- [Nonlinear cubic restoring process (SISO nonlinear)](datasets/sim-siso-nonlinear-cubic/README.md) — [ZIP](datasets/sim-siso-nonlinear-cubic/sim-siso-nonlinear-cubic.zip).
+- [Nonlinear coupled two-state process (MIMO nonlinear)](datasets/sim-mimo-nonlinear/README.md) — [ZIP](datasets/sim-mimo-nonlinear/sim-mimo-nonlinear.zip).
+- [Open-loop unstable process under feedback (SISO closed-loop)](datasets/sim-siso-unstable-feedback/README.md) — [ZIP](datasets/sim-siso-unstable-feedback/sim-siso-unstable-feedback.zip).
+- [Negative test: duplicate MIMO inputs (MIMO negative)](datasets/sim-mimo-collinear-negative/README.md) — [ZIP](datasets/sim-mimo-collinear-negative/sim-mimo-collinear-negative.zip).
+
+[Coverage targets and remaining qualification](SYNTHETIC_COVERAGE.json)

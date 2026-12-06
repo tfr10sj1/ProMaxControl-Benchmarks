@@ -1,0 +1,63 @@
+{
+  "source_type": "original synthetic discrete-time benchmark, not real measurement",
+  "Ts_seconds": 0.1,
+  "A": [
+    [
+      0.87,
+      0.06
+    ],
+    [
+      0.04,
+      0.82
+    ]
+  ],
+  "B": [
+    [
+      0.12,
+      0.025
+    ],
+    [
+      0.015,
+      0.15
+    ]
+  ],
+  "C": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "D": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "x0": [
+    0,
+    0
+  ],
+  "nonlinearity": null,
+  "feedback_during_identification": null,
+  "duplicate_inputs": false,
+  "timing": "y[k] = C x[k] + v[k]; x[k+1] = A x[k]+B u[k]+nonlinearity+e1*d[k]",
+  "state_units": "normalized deviations",
+  "input_units": "normalized",
+  "output_units": "normalized",
+  "actuator_bounds": [
+    -1,
+    1
+  ],
+  "poles_or_local_linear_poles": [
+    "0.8999999999999995",
+    "0.7900000000000005"
+  ]
+}

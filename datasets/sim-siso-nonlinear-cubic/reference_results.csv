@@ -1,0 +1,10 @@
+quantity,value,unit,provenance
+sample_time,0.1,s,exact model or calculated input diagnostic
+state_dimension,1,count,exact model or calculated input diagnostic
+input_dimension,1,count,exact model or calculated input diagnostic
+output_dimension,1,count,exact model or calculated input diagnostic
+identification_input_lag4_rank,4,count,exact model or calculated input diagnostic
+expected_full_lag4_rank,4,count,exact model or calculated input diagnostic
+cubic_coefficient,-0.04,normalized,exact model or calculated input diagnostic
+local_linear_input_gain,0.15,normalized,exact model or calculated input diagnostic
+pole_1,0.9 at origin,z-plane,exact model or calculated input diagnostic

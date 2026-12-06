@@ -1,0 +1,139 @@
+{
+  "status": "coverage targets, not product qualification",
+  "cases": [
+    {
+      "id": "sim-siso-first-order",
+      "type": "SISO",
+      "inputs": 1,
+      "outputs": 1,
+      "rows": 1600,
+      "controller_reference_executed": true,
+      "expected_negative": false,
+      "zip": "datasets/sim-siso-first-order/sim-siso-first-order.zip"
+    },
+    {
+      "id": "sim-siso-deadtime",
+      "type": "SISO",
+      "inputs": 1,
+      "outputs": 1,
+      "rows": 1600,
+      "controller_reference_executed": false,
+      "expected_negative": false,
+      "zip": "datasets/sim-siso-deadtime/sim-siso-deadtime.zip"
+    },
+    {
+      "id": "sim-simo-motor",
+      "type": "SIMO",
+      "inputs": 1,
+      "outputs": 2,
+      "rows": 1600,
+      "controller_reference_executed": false,
+      "expected_negative": false,
+      "zip": "datasets/sim-simo-motor/sim-simo-motor.zip"
+    },
+    {
+      "id": "sim-miso-thermal",
+      "type": "MISO",
+      "inputs": 2,
+      "outputs": 1,
+      "rows": 1600,
+      "controller_reference_executed": false,
+      "expected_negative": false,
+      "zip": "datasets/sim-miso-thermal/sim-miso-thermal.zip"
+    },
+    {
+      "id": "sim-mimo-coupled",
+      "type": "MIMO",
+      "inputs": 2,
+      "outputs": 2,
+      "rows": 1600,
+      "controller_reference_executed": false,
+      "expected_negative": false,
+      "zip": "datasets/sim-mimo-coupled/sim-mimo-coupled.zip"
+    },
+    {
+      "id": "sim-siso-nonminimum-phase",
+      "type": "SISO",
+      "inputs": 1,
+      "outputs": 1,
+      "rows": 1600,
+      "controller_reference_executed": false,
+      "expected_negative": false,
+      "zip": "datasets/sim-siso-nonminimum-phase/sim-siso-nonminimum-phase.zip"
+    },
+    {
+      "id": "sim-siso-resonance",
+      "type": "SISO",
+      "inputs": 1,
+      "outputs": 1,
+      "rows": 1600,
+      "controller_reference_executed": false,
+      "expected_negative": false,
+      "zip": "datasets/sim-siso-resonance/sim-siso-resonance.zip"
+    },
+    {
+      "id": "sim-siso-nonlinear-cubic",
+      "type": "SISO nonlinear",
+      "inputs": 1,
+      "outputs": 1,
+      "rows": 1600,
+      "controller_reference_executed": false,
+      "expected_negative": false,
+      "zip": "datasets/sim-siso-nonlinear-cubic/sim-siso-nonlinear-cubic.zip"
+    },
+    {
+      "id": "sim-mimo-nonlinear",
+      "type": "MIMO nonlinear",
+      "inputs": 2,
+      "outputs": 2,
+      "rows": 1600,
+      "controller_reference_executed": false,
+      "expected_negative": false,
+      "zip": "datasets/sim-mimo-nonlinear/sim-mimo-nonlinear.zip"
+    },
+    {
+      "id": "sim-siso-unstable-feedback",
+      "type": "SISO closed-loop",
+      "inputs": 1,
+      "outputs": 1,
+      "rows": 1600,
+      "controller_reference_executed": false,
+      "expected_negative": false,
+      "zip": "datasets/sim-siso-unstable-feedback/sim-siso-unstable-feedback.zip"
+    },
+    {
+      "id": "sim-mimo-collinear-negative",
+      "type": "MIMO negative",
+      "inputs": 2,
+      "outputs": 2,
+      "rows": 1600,
+      "controller_reference_executed": false,
+      "expected_negative": true,
+      "zip": "datasets/sim-mimo-collinear-negative/sim-mimo-collinear-negative.zip"
+    }
+  ],
+  "model_families": [
+    "ARX",
+    "VARX",
+    "N4SID",
+    "MOESP",
+    "CVA",
+    "NARX",
+    "GP-ARX",
+    "Koopman",
+    "SINDy"
+  ],
+  "controllers": [
+    "PID",
+    "LQR",
+    "MPC"
+  ],
+  "remaining": [
+    "Published real SISO/MISO/SIMO/MIMO research data with verified licenses",
+    "Hysteresis and more complex high-order nonlinear plants",
+    "Negative data-import cases (missing data, timebase errors, nonfinite values)",
+    "Controller reference simulations on all applicable plants, including constraints and mismatch",
+    "Actual production 27-combination qualification and C99 SIL",
+    "Independent blind final test not available in public repo"
+  ]
+}

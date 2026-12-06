@@ -1,0 +1,15 @@
+quantity,value,unit,provenance
+sample_time,0.2,s,exact model or calculated input diagnostic
+state_dimension,4,count,exact model or calculated input diagnostic
+input_dimension,1,count,exact model or calculated input diagnostic
+output_dimension,1,count,exact model or calculated input diagnostic
+identification_input_lag4_rank,4,count,exact model or calculated input diagnostic
+expected_full_lag4_rank,4,count,exact model or calculated input diagnostic
+extra_input_delay_samples,3,sample,exact model or calculated input diagnostic
+first_step_response_sample,4,sample,exact model or calculated input diagnostic
+steady_state_gain,1.25,normalized output/input,exact model or calculated input diagnostic
+pole_1,0.88,z-plane,exact model or calculated input diagnostic
+pole_2,0,z-plane,exact model or calculated input diagnostic
+pole_3,0,z-plane,exact model or calculated input diagnostic
+pole_4,0,z-plane,exact model or calculated input diagnostic
+dc_gain_y1_u1,1.25,normalized,exact model or calculated input diagnostic

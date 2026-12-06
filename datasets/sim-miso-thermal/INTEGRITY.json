@@ -1,0 +1,109 @@
+{
+  "verification": "All generated CSV fields round-trip exactly in binary64, all original plant replays <= 1e-12 max absolute output error, input lag rank checked; ZIP member CRC32 and SHA-256 verified before publishing. Python verifier supplied but not executed by publisher.",
+  "records": {
+    "identification": {
+      "rows": 640,
+      "seed": 18413,
+      "columns": 4,
+      "input_lag4_rank": 8,
+      "max_abs_state": 0.8367852556418576,
+      "js_replay_max_abs_error": 0
+    },
+    "validation": {
+      "rows": 320,
+      "seed": 93781,
+      "columns": 4,
+      "input_lag4_rank": 8,
+      "max_abs_state": 0.7477442291408509,
+      "js_replay_max_abs_error": 0
+    },
+    "test": {
+      "rows": 320,
+      "seed": 50129,
+      "columns": 4,
+      "input_lag4_rank": 8,
+      "max_abs_state": 0.7032768663834408,
+      "js_replay_max_abs_error": 0
+    },
+    "stress": {
+      "rows": 320,
+      "seed": 72893,
+      "columns": 6,
+      "input_lag4_rank": 8,
+      "max_abs_state": 0.8818995482411444,
+      "js_replay_max_abs_error": 0
+    }
+  },
+  "files": [
+    {
+      "path": "identification.csv",
+      "sha256": "9eca4d88fc364be1a679547b3c460ad58924ea069c47eb041559b98332f88e1d",
+      "bytes": 24823
+    },
+    {
+      "path": "validation.csv",
+      "sha256": "bcf64492b9127210eaf89869647f5bfe8f21e770552802c8f4757d18b8fc41d5",
+      "bytes": 12391
+    },
+    {
+      "path": "test.csv",
+      "sha256": "5518210f05cccd2f8956cca283db619d141b35d8e1aee76782a6ffe062933b1b",
+      "bytes": 12448
+    },
+    {
+      "path": "stress.csv",
+      "sha256": "50d9c1ad5e092db43ea0d2264a0659baba10129021ab0a7590d86c1d7635809f",
+      "bytes": 26352
+    },
+    {
+      "path": "truth.json",
+      "sha256": "5722b3230aca529d5ce9652f7f8d7497ff12404f5c38069c1cd9872ef8266105",
+      "bytes": 774
+    },
+    {
+      "path": "plant_model.py",
+      "sha256": "8842a3d8ef0150f6cabee5c9010b104504de4e28935e3ee044a6f41ff908708d",
+      "bytes": 980
+    },
+    {
+      "path": "verify.py",
+      "sha256": "f542e268026251291c76aef8228a6f341de477946ded4b262b0631a9ff9d32ef",
+      "bytes": 1317
+    },
+    {
+      "path": "LICENSE.md",
+      "sha256": "7c6a455ccfd99abbf9aa47b40baeab9f6f3ae61f58f9269d1479fc331d01ec9d",
+      "bytes": 511
+    },
+    {
+      "path": "reference_results.csv",
+      "sha256": "cb00a685240e12730f9e145ac948515c30e4bd95b74c2d132bac1fce9c27b27c",
+      "bytes": 752
+    },
+    {
+      "path": "control_requirements.json",
+      "sha256": "70067e77bb821e465053e991622c3aa8d644a425ac3196eb97a744d744f5579a",
+      "bytes": 1293
+    },
+    {
+      "path": "metadata.json",
+      "sha256": "337665fb307c66faef2f0c1893c139f51747568ea815720217e0e1219003792c",
+      "bytes": 1447
+    },
+    {
+      "path": "PHYSICS.md",
+      "sha256": "d8ea3b058561049c7e7c26a6fe68c976f64b505f163e08cce5b9ec5de6131296",
+      "bytes": 762
+    },
+    {
+      "path": "VALIDATION.md",
+      "sha256": "c40ba2ca93122ef89152a529374af2063a2d81a93b28d44f44a956b7f15b4c1e",
+      "bytes": 1584
+    },
+    {
+      "path": "README.md",
+      "sha256": "dbe8a30895eef824ad3c408b86008c7bad7a74a0ab08ac7729a5d6f3834291e5",
+      "bytes": 839
+    }
+  ]
+}
