@@ -1,0 +1,11 @@
+{
+  "name": "BLDC steering actuator — frequency chirp",
+  "source_commit": "2804e024cc5384aeb49a2fada341d9b707eac009",
+  "source_group": "test4_frequency_chirp",
+  "license": "CC BY 4.0",
+  "csv_files": 10,
+  "rows": 11964,
+  "numeric_fields": 119640,
+  "timebase": "original recorded timestamps, irregular",
+  "scope": "complete original experiment series only"
+}

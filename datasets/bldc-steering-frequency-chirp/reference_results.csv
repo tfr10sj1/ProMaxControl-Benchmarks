@@ -1,0 +1,4 @@
+parameter,value,unit,source,kind
+natural_frequency,23.8,rad/s,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/README.md,author-reported Phase 1 parameter
+damping_ratio,0.343,dimensionless,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/README.md,author-reported Phase 1 parameter
+small_signal_bandwidth_minus_3dB,5.38,Hz,https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009/README.md,author-reported Phase 1 parameter

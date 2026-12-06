@@ -1,0 +1,5 @@
+# BLDC steering actuator — frequency chirp
+
+Complete frequency-chirp experimental series (Phase 1 test 4): all 10 original CSV recordings, 11964 rows. This is the complete test 4 subset, not the other Phase 1 tests or Phase 4 HIL data. All original file bytes are preserved, with separate runs. Use position command and measured position to identify closed-loop actuator dynamics. The chirps cover 0.1–10 Hz according to the source. Recorded sampling is irregular; use time_s, not the 8 kHz inner current-loop rate. See PHYSICS.md, VALIDATION.md, reference_results.csv, LICENSE-DATA.md and INTEGRITY.json.
+
+Juan Camilo Díaz-López, Jesús Alberto Lastra-Robles, Francisco Javier Burgos-Flórez, Universidad Nacional de Colombia, Experimental Characterization of Load-Dependent Steering Capability and Its Integration into Predictive Path Tracking Control, source revision 2804e024cc5384aeb49a2fada341d9b707eac009, https://github.com/JCamiloD06/load-dependent-steering-mpc/tree/2804e024cc5384aeb49a2fada341d9b707eac009. Experimental data and documentation CC BY 4.0, source README section 7.
