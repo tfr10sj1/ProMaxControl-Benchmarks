@@ -1,0 +1,5 @@
+/local-data/
+/.venv/
+__pycache__/
+*.zip
+*.mat

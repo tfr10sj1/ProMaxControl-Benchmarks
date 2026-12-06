@@ -23,3 +23,5 @@ Download the repository via Code → Download ZIP. See [dataset index](DATASET_I
 ## Test protocol
 
 Use original sampling, units and signal roles. Keep final validation untouched; compare free simulation on matching windows and initialization. Report fit, RMSE, residuals and stability. Good fit does not qualify a controller or its C code. The published research baselines are not results obtained by this repository. Only Cascaded Tanks measurement CSVs are mirrored; other entries link to original sources.
+
+[Local lossless conversion guide](LOCAL_CONVERSION.md) · [Further dataset candidates](CANDIDATES.md)
