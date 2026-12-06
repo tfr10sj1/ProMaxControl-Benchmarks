@@ -37,5 +37,18 @@
   ],
   "total_values": 4096,
   "roundtrip": "Previously verified bitwise identical float64 values. Git blob hashes match the verified CSV bytes.",
-  "note": "No filtering, normalization, resampling, dropped samples or model fitting."
+  "note": "No filtering, normalization, resampling, dropped samples or model fitting.",
+  "packaging_verification": "Original archive SHA-256 verified; both original data members checked against upstream ZIP CRC and length; all 4096 full-precision CSV values re-compared bitwise to MAT; all archive members SHA-256 and CRC checked",
+  "original_data_members": [
+    {
+      "path": "original/dataBenchmark.csv",
+      "sha256": "ef2388ed822f3aef4aa80d6b0f2b466dd80b361786b3eafc7a2957c31ea323a7",
+      "bytes": 30014
+    },
+    {
+      "path": "original/dataBenchmark.mat",
+      "sha256": "cb2f88d4388be4d3f2a24c6402fba804976aac5f2e1f26cda59ea0a38d016eab",
+      "bytes": 24401
+    }
+  ]
 }

@@ -53,3 +53,5 @@ These are original mathematical processes, not measured research data. All ZIPs 
 - [Negative test: duplicate MIMO inputs (MIMO negative)](datasets/sim-mimo-collinear-negative/README.md) — [ZIP](datasets/sim-mimo-collinear-negative/sim-mimo-collinear-negative.zip).
 
 [Coverage targets and remaining qualification](SYNTHETIC_COVERAGE.json)
+
+[Complete measured Cascaded Tanks dataset ZIP](datasets/cascaded-tanks/Cascaded_Tanks.zip) — official estimation/test data, original MAT/CSV, CC BY-SA 4.0.
