@@ -1,0 +1,10 @@
+dataset,status,license,source
+"cascaded-tanks","CSV included","CC BY-SA 4.0","https://doi.org/10.4121/12960104"
+"silverbox","Source link only","Redistribution permission not verified","https://drive.google.com/file/d/17iS-6oBUUgrmiAcrZoG9S5sOaljZnDSy/view"
+"wiener-hammerstein","Source link only","Redistribution permission not verified","https://drive.google.com/file/d/16ipySVfKfxkwqWmbO9Z19-VjDoC2S6hx/view"
+"emps","Source link only","Redistribution permission not verified","https://drive.google.com/file/d/1zwoXYa9-3f8NQ0ohzmjpF7UxbNgRTHkS/view"
+"coupled-electric-drives","Not downloaded; source link only","Redistribution permission not verified","https://uu.diva-portal.org/smash/get/diva2:1165531/FULLTEXT01.zip"
+"f16-gvt","Not downloaded; source link only","CC BY-SA 4.0 reported; verify source terms before mirroring","https://doi.org/10.4121/12954911"
+"matlab-two-tank","Source link only","Redistribution permission not verified","https://www.mathworks.com/help/ident/examples.html"
+"matlab-motorized-camera","Source link only","Redistribution permission not verified","https://www.mathworks.com/help/ident/examples.html"
+"robot-arm","Source link only","Provenance and redistribution permission not verified","https://www.mathworks.com/help/ident/examples.html"

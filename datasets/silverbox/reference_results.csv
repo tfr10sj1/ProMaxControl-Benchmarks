@@ -1,0 +1,13 @@
+benchmark_case,model,metric,value,unit,source
+SB1,LTI SS,free_run_RMSE,6.96,mV,https://doi.org/10.1017/dce.2026.10067
+SB1,ARX,free_run_RMSE,6.95,mV,https://doi.org/10.1017/dce.2026.10067
+SB1,Polynomial NARX,free_run_RMSE,0.505,mV,https://doi.org/10.1017/dce.2026.10067
+SB1,GP NARX,free_run_RMSE,0.418,mV,https://doi.org/10.1017/dce.2026.10067
+SB2,LTI SS,free_run_RMSE,14.4,mV,https://doi.org/10.1017/dce.2026.10067
+SB2,ARX,free_run_RMSE,14.3,mV,https://doi.org/10.1017/dce.2026.10067
+SB2,Polynomial NARX,free_run_RMSE,1.41,mV,https://doi.org/10.1017/dce.2026.10067
+SB2,GP NARX,free_run_RMSE,0.772,mV,https://doi.org/10.1017/dce.2026.10067
+SB3,LTI SS,free_run_RMSE,6.58,mV,https://doi.org/10.1017/dce.2026.10067
+SB3,ARX,free_run_RMSE,6.58,mV,https://doi.org/10.1017/dce.2026.10067
+SB3,Polynomial NARX,free_run_RMSE,0.455,mV,https://doi.org/10.1017/dce.2026.10067
+SB3,GP NARX,free_run_RMSE,0.373,mV,https://doi.org/10.1017/dce.2026.10067

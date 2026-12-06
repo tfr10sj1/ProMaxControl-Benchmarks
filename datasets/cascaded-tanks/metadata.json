@@ -1,0 +1,36 @@
+{
+  "dataset": "Cascaded Tanks",
+  "sampling_time_seconds": 4,
+  "runs": [
+    {
+      "file": "estimation.csv",
+      "columns": [
+        "uEst",
+        "yEst"
+      ],
+      "sha256": "2c95492a7aefbb67144fb0930de679c1b2c799490af489f8812809be0c17919d",
+      "git_blob_sha1": "383fc24896c826d71d5714b13eb3b836e3f56826",
+      "rows": 1024,
+      "values": 2048,
+      "Ts_seconds": 4,
+      "time_column": null,
+      "dtype": "float64",
+      "original_member": "CascadedTanksFiles/dataBenchmark.mat"
+    },
+    {
+      "file": "validation.csv",
+      "columns": [
+        "uVal",
+        "yVal"
+      ],
+      "sha256": "9ee61c5e952bd7aebc1327931b3849b608d02169dc9f09fac74683ad50363dfe",
+      "git_blob_sha1": "75403ec0b0ed0604d5878aa75b93fa0e78a6ebe5",
+      "rows": 1024,
+      "values": 2048,
+      "Ts_seconds": 4,
+      "time_column": null,
+      "dtype": "float64",
+      "original_member": "CascadedTanksFiles/dataBenchmark.mat"
+    }
+  ]
+}

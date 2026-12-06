@@ -1,0 +1,5 @@
+benchmark_case,model,metric,value,unit,source
+EMPS,LTI SS,free_run_RMSE,5.2,mm,https://doi.org/10.1017/dce.2026.10067
+EMPS,ARX,free_run_RMSE,11,mm,https://doi.org/10.1017/dce.2026.10067
+EMPS,Polynomial NARX,free_run_RMSE,2.65,mm,https://doi.org/10.1017/dce.2026.10067
+EMPS,GP NARX,free_run_RMSE,78,mm,https://doi.org/10.1017/dce.2026.10067

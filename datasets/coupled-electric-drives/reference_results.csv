@@ -1,0 +1,9 @@
+benchmark_case,model,metric,value,unit,source
+CED1,LTI SS,free_run_RMSE,0.234,original output unit,https://doi.org/10.1017/dce.2026.10067
+CED1,ARX,free_run_RMSE,0.433,original output unit,https://doi.org/10.1017/dce.2026.10067
+CED1,Polynomial NARX,free_run_RMSE,0.23,original output unit,https://doi.org/10.1017/dce.2026.10067
+CED1,GP NARX,free_run_RMSE,0.087,original output unit,https://doi.org/10.1017/dce.2026.10067
+CED2,LTI SS,free_run_RMSE,0.309,original output unit,https://doi.org/10.1017/dce.2026.10067
+CED2,ARX,free_run_RMSE,0.179,original output unit,https://doi.org/10.1017/dce.2026.10067
+CED2,Polynomial NARX,free_run_RMSE,0.137,original output unit,https://doi.org/10.1017/dce.2026.10067
+CED2,GP NARX,free_run_RMSE,0.0696,original output unit,https://doi.org/10.1017/dce.2026.10067

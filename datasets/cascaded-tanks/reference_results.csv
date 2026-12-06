@@ -1,0 +1,5 @@
+benchmark_case,model,metric,value,unit,source
+CT,LTI SS,free_run_RMSE,0.6,V,https://doi.org/10.1017/dce.2026.10067
+CT,ARX,free_run_RMSE,0.682,V,https://doi.org/10.1017/dce.2026.10067
+CT,Polynomial NARX,free_run_RMSE,0.417,V,https://doi.org/10.1017/dce.2026.10067
+CT,GP NARX,free_run_RMSE,0.839,V,https://doi.org/10.1017/dce.2026.10067
